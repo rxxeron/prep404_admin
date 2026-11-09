@@ -33,3 +33,11 @@ yarn-error.log*
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+
+# Book Scanner & Scans
+BookScans/
+bookscans/
+book_scanner/
+bookscanner/
+
